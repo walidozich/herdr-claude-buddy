@@ -64,7 +64,7 @@ It stops before the session's name, so the name stays readable.
 
 ![The avatar stops before the session's name](docs/name.png)
 
-The screenshots show the real mod in Herdr, with a stand-in for Claude Code that plays each state. The red background is a theme of its own and is not part of this mod.
+The screenshots show the real mod in Herdr, with a stand-in for Claude Code that plays each state. The red background is a theme of its own: [herdr-blood](https://github.com/walidozich/herdr-blood).
 
 ## How it works
 
