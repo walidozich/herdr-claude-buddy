@@ -1,0 +1,1 @@
+{ "name": "herdr-buddy", "version": "0.1.0", "description": "Keeps a small stage above the prompt and tells Herdr what Claude is doing, so the avatar can act it out", "types": "./types/index.d.ts" }

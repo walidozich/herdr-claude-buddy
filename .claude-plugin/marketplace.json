@@ -1,0 +1,5 @@
+{
+  "name": "herdr-claude-buddy",
+  "owner": { "name": "walidozich" },
+  "plugins": [{ "name": "herdr-buddy", "source": "./herdr-buddy" }]
+}
